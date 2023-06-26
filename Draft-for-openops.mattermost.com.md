@@ -41,7 +41,15 @@ Deploying the OpenOps sandbox includes the following componenents:
 
 ## Troubleshooting 
 
-- 
+OpenOps 
+- OpenOps General Discussion Forum- https://forum.mattermost.com/c/ai-frameworks/40 
+- OpenOps Troubleshooting Forum - https://forum.mattermost.com/c/ai-frameworks/40 
+- OpenOps Discord Server - TBA 
+
+Mattermost Server
+- Mattermost Troubleshooting Forum - https://forum.mattermost.com/c/trouble-shoot/16
+- Mattermost Community Discussion - https://community.mattermost.com 
+- Mattermost AI Discussion Channel - https://community.mattermost.com/ai-exchange 
 
 ## Usage
 
