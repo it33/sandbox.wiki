@@ -45,7 +45,6 @@ Deploying the OpenOps sandbox includes the following componenents:
 
 OpenOps 
 - OpenOps Troubleshooting Forum - TBA
-- OpenOps Discord Server - TBA 
 - OpenOps General Discussion Forum- TBA
 
 Mattermost Server
