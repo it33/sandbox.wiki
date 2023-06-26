@@ -32,7 +32,7 @@ Deploying the OpenOps sandbox includes the following componenents:
 - 🏰 **Mattermost Server** - Open source, self-hosted alternative to Discord and Slack for strict security environments with playbooks/workflow automation, tools integration, real time 1-1 and group messaging, audio calling and screenshare.  
 - 📙 **PostgreSQL** - Database for storing private data from multi-user, chat collaboration discussions and audit history.    
 - 🤖 **Mattermost AI plugin** - Extension of Mattermost platform for AI bot and generative AI integration. 
-- 🦙 **Open Source, Self-Hosted LLM models** - Models for evaluation and use case development via Hugging Face. 
+- 🦙 **Open Source, Self-Hosted LLM models** - Models for evaluation and use case development via Hugging Face, including GPT4All (runs on a laptop in 4.2 GB) and Falcon LLM (example of leading scaled self-hosted models). 
 - 🧠  **(Optional) Closed Source, Vendor-Hosted AI models** - SaaS-based GenAI models from Azure AI, OpenAI & Anthropic.  
 - 📱 **(Optional) Mattermost Mobile and Desktop Apps** - End user apps for future production deployment. 
 
@@ -84,7 +84,7 @@ Here's a start (with all logos and trademarks belonging to their respective owne
 
 ![image](https://github.com/it33/sandbox/assets/177788/52edf4ed-0c69-467b-aa30-1a820450a7a6)
 
-![image]()
+
 
 
 
