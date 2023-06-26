@@ -45,33 +45,17 @@ Deploying the OpenOps sandbox includes the following componenents:
 
 ## Use Cases 
 
-| Demo | Use Case Example |
+| Screenshot or Demo | Use Case Example |
 |:---|:---|
-| [![Watch the video](https://github.com/it33/sandbox/assets/177788/9bd6db92-9b1b-4c79-bdb6-640653077304)](https://github.com/mattermost/mattermost-plugin-ai/assets/3191642/5282b066-86b5-478d-ae10-57c3cb3ba038) | Conversation - Chat with an LLM right inside the Mattermost interface. Answer are streamed so you don't have to wait:|
-
-
-| Demo | Use Case Example |
-|:---|:---|
-| [![Watch the video](https://github-production-user-asset-6210df.s3.amazonaws.com/177788/244097585-1dbe51fa-fb6c-411f-9e18-4e2c99d4c2f2.png)](https://community.mattermost.com/files/k4gdq47njfg6uxuzr5toq5eb4a/public?h=_Lu6LPIGENzL15vfKYSw3AId2yKSGAGySMH9nCRBr24) | **Discussion Summarization** - Within the OpenOps sandbox a private discussion can be analyzed and summarized by an AI bot and backend to help end users more quickly and easily consume information without any data leaving the self-contained system (see [Use Cases](#use-cases) for more examples). |
-
-
-
-
-
-
-
-| Demo | Use Case Example |
-|:---|:---|
-| https://github.com/mattermost/mattermost-plugin-ai/assets/3191642/f375f1a2-61bf-4ae1-839b-07e44461809b | **Discussion Summarization** - Within the OpenOps sandbox a private discussion can be analyzed and summarized by an AI bot and backend to help end users more quickly and easily consume information without any data leaving the self-contained system (see [Use Cases](#use-cases) for more examples). |
-
-
-
-
-
-### Thread Summarization
+| [![Watch the video](https://github.com/it33/sandbox/assets/177788/9bd6db92-9b1b-4c79-bdb6-640653077304)](https://github.com/mattermost/mattermost-plugin-ai/assets/3191642/5282b066-86b5-478d-ae10-57c3cb3ba038) | Conversation - Chat with an LLM right inside the Mattermost interface. Answer are streamed so you don't have to wait|
+| ![Summarizing Thread](/img/summarize_thread.png) | ### Thread Summarization
 Use the post menu or the `/summarize` command to get a summary of the thread in a DM:
+|
 
-![Summarizing Thread](/img/summarize_thread.png)
+
+
+
+
 
 ### Answer questions about Threads
 Respond to the bot post to ask follow up questions:
