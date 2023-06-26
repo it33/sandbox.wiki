@@ -1,7 +1,5 @@
 Note: Intention of this page is to be posted on openops.mattermost.com on the microsite currently hosting ai.mattermost.com (both URLs can point to the same place, but resolve to openops.mattermost.com). This will be done in parallel with a press release under embargo until June 28, 5am PT: https://docs.google.com/document/d/1OgEMJROEJm4ipSda6Yx26ad8jx9jgXuh8gXunsf0Qgg/edit
 
-
-
 # OpenOps
 
 OpenOps is an open source, AI-enhanced chat collaboration sandbox to accelerate responsible evaluation of generative AI models applied to real world workflows. OpenOps:
