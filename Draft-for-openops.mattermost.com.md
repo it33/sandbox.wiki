@@ -56,6 +56,17 @@ There are a broad range of ways generative AI is integrated to confidential work
 | [![Watch the video](https://github.com/it33/sandbox/assets/177788/9bd6db92-9b1b-4c79-bdb6-640653077304)](https://github.com/mattermost/mattermost-plugin-ai/assets/3191642/5282b066-86b5-478d-ae10-57c3cb3ba038) | React for me | 
 | ![image](https://github.com/it33/sandbox/assets/177788/f4d8356c-766b-46c2-b0b5-31f0ccb8c2b8) | **RLHF Feedback Collection** - Bot posts will have 👍 👎 icons that will later be used to collect feedback for RLHF fine tuning. The idea would be to use this as input for RLHF fine tuning. | 
 
+## FAQ
+
+#### Why is this framework called "OpenOps" and not "Mattermost AI"?
+
+Mattermost is a platform for collaboration and workflow in strict security environments, largely serving defense, government and technology enterprises. While it can apply AI to improving operational workflows, Mattermost is an operational platform, not an AI platform. 
+
+"OpenOps", short for "Open Operations", is intended as a descriptor for the transparency, control and portability Mattermost provides, which can be integrated with AI platforms to produce outcomes that outperform "Closed Operations" and vendor-controlled architectures on multiple fronts, including verifiability, sovereignty, and resiliency. 
+
+#### What visual can I use to illustrate the difference between the OpenOps operational platform versus AI platforms? 
+
+Here's a start (with all logos and trademarks belonging to their respective owners): 
 
 ![image](https://github.com/it33/sandbox/assets/177788/52edf4ed-0c69-467b-aa30-1a820450a7a6)
 
