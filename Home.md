@@ -48,10 +48,11 @@ Deploying the OpenOps sandbox includes the following componenents:
 | Screenshot or Demo | Use Case Example |
 |:---|:---|
 | [![Watch the video](https://github.com/it33/sandbox/assets/177788/9bd6db92-9b1b-4c79-bdb6-640653077304)](https://github.com/mattermost/mattermost-plugin-ai/assets/3191642/5282b066-86b5-478d-ae10-57c3cb3ba038) | Conversation - Chat with an LLM right inside the Mattermost interface. Answer are streamed so you don't have to wait|
-| ![Summarizing Thread](/img/summarize_thread.png) | ### Thread Summarization - Use the post menu or the `/summarize` command to get a summary of the thread in a DM:
+| ![Summarizing Thread](https://github.com/it33/sandbox/assets/177788/64b191b8-d12a-4319-937d-8cfe20531372) | ### Thread Summarization - Use the post menu or the `/summarize` command to get a summary of the thread in a DM:
 |
 
 ![image](https://github.com/it33/sandbox/assets/177788/d0eabad8-f30a-4b7b-977b-32aa54e79c1f)
+
 
 ![image](https://github.com/it33/sandbox/assets/177788/64b191b8-d12a-4319-937d-8cfe20531372)
 
