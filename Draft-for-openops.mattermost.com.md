@@ -43,41 +43,18 @@ Deploying the OpenOps sandbox includes the following componenents:
 
 - 
 
-## Use Cases 
+## Usage
 
-The OpenOps platform supports a broad range of use cases: 
+There are a broad range of ways generative AI is integrated to confidential workplace discussions: 
 
-| Screenshot or Demo | Use Case Example |
+| Visual Example | Usage Description |
 |:---|:---|
-| [![Streaming Conversation](https://github.com/it33/sandbox/assets/177788/2f61d5ad-8846-4b67-85ff-3da845cad8ca)](https://user-images.githubusercontent.com/3191642/239080908-f375f1a2-61bf-4ae1-839b-07e44461809b.mp4) | Streaming Conversation - Chat with an LLM right inside the Mattermost interface. Answer are streamed so you don't have to wait |
-| ![Summarizing Thread](https://github.com/it33/sandbox/assets/177788/64b191b8-d12a-4319-937d-8cfe20531372) | ### Thread Summarization - Use the post menu or the `/summarize` command to get a summary of the thread in a DM |
+| [![Streaming Conversation](https://github.com/it33/sandbox/assets/177788/2f61d5ad-8846-4b67-85ff-3da845cad8ca)](https://user-images.githubusercontent.com/3191642/239080908-f375f1a2-61bf-4ae1-839b-07e44461809b.mp4) | **Streaming Conversation** - The OpenOps platform reproduces streamed replies from popular GenAI chatbots creating a sense of responsiveness and conversational engagement, while masking actual wait times. |
+| ![Summarizing Thread](https://github.com/it33/sandbox/assets/177788/64b191b8-d12a-4319-937d-8cfe20531372) | **Discussion Summarization:** Use the "Summarize Thread" menu option or the `/summarize` command to get a summary of the thread in a Direct Message from an AI bot. <br><br>AI-generated summaries can be created from private, chat-based discussions to speed information flows and decision-making while reducing the time and cost required for organizations to stay up-to-date.  |
 | ![image](https://github.com/it33/sandbox/assets/177788/d0eabad8-f30a-4b7b-977b-32aa54e79c1f) | Contextual Interrogation | 
 | ![image](https://github.com/it33/sandbox/assets/177788/2effa792-b997-4c08-abf3-100317be519a) | Chat anywhere | 
 | [![Watch the video](https://github.com/it33/sandbox/assets/177788/9bd6db92-9b1b-4c79-bdb6-640653077304)](https://github.com/mattermost/mattermost-plugin-ai/assets/3191642/5282b066-86b5-478d-ae10-57c3cb3ba038) | React for me | 
-
-
-![image](https://github.com/it33/sandbox/assets/177788/64b191b8-d12a-4319-937d-8cfe20531372)
-
-
-### Answer questions about Threads
-Respond to the bot post to ask follow up questions:
-
-https://github.com/mattermost/mattermost-plugin-ai/assets/3191642/6fed05e2-ee68-40db-9ee4-870c61ccf5dd
-
-### Chat anywhere
-Just mention @ai anywhere in Mattermost to ask it to respond. It will be given the context of the thread you are participating in:
-
-![Bot Chat](/img/mention_bot.png)
-
-### React for me
-Just for fun! Use the post menu to ask the bot to react to the post. It will try to pick an appropriate reaction.
-
-https://github.com/mattermost/mattermost-plugin-ai/assets/3191642/5282b066-86b5-478d-ae10-57c3cb3ba038
-
-### RLHF Feedback Collection
-Bot posts will have 👍 👎 icons that will later be used to collect feedback for RLHF fine tuning. The idea would be to use this as input for RLHF fine tuning.
-
-
+| ![image](https://github.com/it33/sandbox/assets/177788/f4d8356c-766b-46c2-b0b5-31f0ccb8c2b8) | **RLHF Feedback Collection** - Bot posts will have 👍 👎 icons that will later be used to collect feedback for RLHF fine tuning. The idea would be to use this as input for RLHF fine tuning. | 
 
 
 ![image](https://github.com/it33/sandbox/assets/177788/52edf4ed-0c69-467b-aa30-1a820450a7a6)
